@@ -33,3 +33,13 @@ Three classification models were implemented and evaluated:
 - **Accuracy**: 80%
 - **Precision**: 80%
 - **Recall**: 85%
+
+## 📈 Dashboard Pages
+
+### 1. Home Page
+
+![Home Page Dashboard](./Images/Home.png)
+
+### 2. Action Page
+
+![Metrics Page](./Images/Metrics.png)
